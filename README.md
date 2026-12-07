@@ -18,4 +18,4 @@ PowerShell · C# / .NET (WPF) · Python · Cloudflare Workers and D1 · MCP
 
 Arabic is my first language; English is how I work.
 
-<p dir="ltr">سر حلاوتها في بساطتها (Its beauty lies in its simplicity.)</p>
+‎سر حلاوتها في بساطتها (Its beauty lies in its simplicity.)
